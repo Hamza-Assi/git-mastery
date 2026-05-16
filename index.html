@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Git Mastery — From Zero to Hero</title>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@300;400;500;600;700&family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,700;0,9..144,900;1,9..144,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script src="script.js" defer></script>
+</head>
+<body>
+
+<button class="hamburger" onclick="toggleSidebar()">☰</button>
+
+<div class="app">
+
+<!-- ============================== SIDEBAR ============================== -->
+<nav class="sidebar" id="sidebar">
+  <div class="sidebar-logo">
+    <div class="logo-text"><span>Git</span> Mastery</div>
+    <div class="logo-sub">From Zero to Hero</div>
+  </div>
+
+  <div class="progress-bar-wrap">
+    <div class="progress-label"><span>PROGRESS</span><span id="prog-text">0 / 20</span></div>
+    <div class="progress-track"><div class="progress-fill" id="prog-fill"></div></div>
+  </div>
+
+  <div class="sidebar-nav" id="sidebar-nav"></div>
+</nav>
+
+<!-- ============================== MAIN ============================== -->
+<main class="main">
+  <div class="topbar">
+    <div class="topbar-breadcrumb" id="breadcrumb">Git Mastery → <span>Select a lesson</span></div>
+    <span class="level-badge" id="level-badge"></span>
+  </div>
+  <div class="content" id="lesson-content">
+    <!-- Welcome screen -->
+    <div style="padding: 60px 0; text-align: center; animation: fadeUp 0.6s ease both;">
+      <div style="font-size: 64px; margin-bottom: 24px;">🌿</div>
+      <h1 style="font-family: var(--display); font-size: 42px; font-weight: 900; font-style: italic; margin-bottom: 16px;">Welcome to Git Mastery</h1>
+      <p style="color: var(--muted); font-size: 14px; max-width: 500px; margin: 0 auto 32px; line-height: 1.8;">
+        A structured, interactive journey through every Git concept — from your very first <code style="color:var(--orange)">git init</code> to advanced rebasing and workflows used by pro teams.
+      </p>
+      <div style="display: flex; gap: 16px; justify-content: center; flex-wrap: wrap;">
+        <div style="background: var(--surface); border: 1px solid var(--border); border-radius: 8px; padding: 16px 24px; font-size: 12px;">
+          <div style="color: var(--beginner); font-weight: 700; margin-bottom: 4px;">🟢 BEGINNER</div>
+          <div style="color: var(--muted);">6 lessons</div>
+        </div>
+        <div style="background: var(--surface); border: 1px solid var(--border); border-radius: 8px; padding: 16px 24px; font-size: 12px;">
+          <div style="color: var(--intermediate); font-weight: 700; margin-bottom: 4px;">🟠 INTERMEDIATE</div>
+          <div style="color: var(--muted);">6 lessons</div>
+        </div>
+        <div style="background: var(--surface); border: 1px solid var(--border); border-radius: 8px; padding: 16px 24px; font-size: 12px;">
+          <div style="color: var(--advanced); font-weight: 700; margin-bottom: 4px;">🔴 ADVANCED</div>
+          <div style="color: var(--muted);">5 lessons</div>
+        </div>
+        <div style="background: var(--surface); border: 1px solid var(--border); border-radius: 8px; padding: 16px 24px; font-size: 12px;">
+          <div style="color: var(--master); font-weight: 700; margin-bottom: 4px;">🟣 MASTER</div>
+          <div style="color: var(--muted);">3 lessons</div>
+        </div>
+      </div>
+      <button class="btn btn-orange" style="margin-top: 32px; padding: 12px 28px; font-size: 13px;" onclick="loadLesson(0)">Start Learning →</button>
+    </div>
+  </div>
+</main>
+</div>
+
+
+</body>
+</html>
